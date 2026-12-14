@@ -1,0 +1,103 @@
+{
+  "version": 4,
+  "updatedAt": "2026-12-14",
+  "weekId": "2026-W51",
+  "wallpapers": [
+    {
+      "id": "2026_w51_neon_tokyo_night",
+      "title": "Neon Tokyo Night",
+      "author": "Aura Studio",
+      "category": "cyberpunk",
+      "tags": [
+        "4K",
+        "neon",
+        "tokyo",
+        "night"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_neon_tokyo_night.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_neon_tokyo_night.webp",
+      "width": 768,
+      "height": 1376,
+      "colors": [
+        "#768072",
+        "#3E4341",
+        "#212525",
+        "#091216"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_liquid_obsidian",
+      "title": "Liquid Obsidian",
+      "author": "Aura Studio",
+      "category": "abstract",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "obsidian",
+        "3D"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_liquid_obsidian.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_liquid_obsidian.webp",
+      "width": 768,
+      "height": 1376,
+      "colors": [
+        "#5D7C72",
+        "#101820",
+        "#05090F",
+        "#020408"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_alpine_aurora",
+      "title": "Alpine Aurora",
+      "author": "Aura Studio",
+      "category": "nature",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "aurora",
+        "mountains"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_alpine_aurora.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_alpine_aurora.webp",
+      "width": 768,
+      "height": 1376,
+      "colors": [
+        "#78A08A",
+        "#3B5160",
+        "#1F3040",
+        "#0A1319"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_golden_desert_dunes",
+      "title": "Golden Desert Dunes",
+      "author": "Aura Studio",
+      "category": "nature",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "aurora",
+        "mountains"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_golden_desert_dunes.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_golden_desert_dunes.webp",
+      "width": 768,
+      "height": 1376,
+      "colors": [
+        "#87522D",
+        "#2A3751",
+        "#0F1D31",
+        "#030E1A"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    }
+  ]
+}
