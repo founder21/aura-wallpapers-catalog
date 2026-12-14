@@ -1,8 +1,344 @@
 {
-  "version": 4,
+  "version": 11,
   "updatedAt": "2026-12-14",
   "weekId": "2026-W51",
   "wallpapers": [
+    {
+      "id": "2026_w51_astral_whale_clouds",
+      "title": "Astral Whale Clouds",
+      "author": "Aura Studio",
+      "category": "digital_art",
+      "tags": [
+        "4K",
+        "art",
+        "fantasy",
+        "illustration"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_astral_whale_clouds.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_astral_whale_clouds.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#A58584",
+        "#6B5E6E",
+        "#49485F",
+        "#292F47"
+      ],
+      "isFeatured": false,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_crystal_forest_stag",
+      "title": "Crystal Forest Stag",
+      "author": "Aura Studio",
+      "category": "digital_art",
+      "tags": [
+        "4K",
+        "art",
+        "fantasy",
+        "illustration"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_crystal_forest_stag.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_crystal_forest_stag.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#6397A4",
+        "#3A5E72",
+        "#284256",
+        "#162738"
+      ],
+      "isFeatured": false,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_cyber_monorail_overpass",
+      "title": "Cyber Monorail Overpass",
+      "author": "Aura Studio",
+      "category": "cyberpunk",
+      "tags": [
+        "4K",
+        "cyberpunk",
+        "neon",
+        "night"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_cyber_monorail_overpass.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_cyber_monorail_overpass.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#54686A",
+        "#2B4046",
+        "#1B2D33",
+        "#0F1A1E"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_rain_slicked_megacity",
+      "title": "Rain Slicked Megacity",
+      "author": "Aura Studio",
+      "category": "cyberpunk",
+      "tags": [
+        "4K",
+        "cyberpunk",
+        "neon",
+        "night"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_rain_slicked_megacity.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_rain_slicked_megacity.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#4C6278",
+        "#2B3646",
+        "#1B1F2A",
+        "#0B1218"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_lonely_moon_horizon",
+      "title": "Lonely Moon Horizon",
+      "author": "Aura Studio",
+      "category": "minimal",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "minimal",
+        "night"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_lonely_moon_horizon.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_lonely_moon_horizon.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#0E1D2A",
+        "#06131F",
+        "#040C15",
+        "#02050A"
+      ],
+      "isFeatured": false,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_brutalist_sunlight_atrium",
+      "title": "Brutalist Sunlight Atrium",
+      "author": "Aura Studio",
+      "category": "architecture",
+      "tags": [
+        "4K",
+        "architecture",
+        "minimal",
+        "geometry"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_brutalist_sunlight_atrium.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_brutalist_sunlight_atrium.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#AEA393",
+        "#777065",
+        "#5F574D",
+        "#3A3126"
+      ],
+      "isFeatured": false,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_glass_skyscraper_spiral",
+      "title": "Glass Skyscraper Spiral",
+      "author": "Aura Studio",
+      "category": "architecture",
+      "tags": [
+        "4K",
+        "architecture",
+        "minimal",
+        "geometry"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_glass_skyscraper_spiral.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_glass_skyscraper_spiral.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#726752",
+        "#52442F",
+        "#3E3120",
+        "#201A12"
+      ],
+      "isFeatured": false,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_crimson_eclipse_nebula",
+      "title": "Crimson Eclipse Nebula",
+      "author": "Aura Studio",
+      "category": "space",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "space",
+        "cosmos"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_crimson_eclipse_nebula.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_crimson_eclipse_nebula.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#7D6264",
+        "#513C47",
+        "#352833",
+        "#1A1A25"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_saturn_rings_horizon",
+      "title": "Saturn Rings Horizon",
+      "author": "Aura Studio",
+      "category": "space",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "space",
+        "cosmos"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_saturn_rings_horizon.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_saturn_rings_horizon.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#675E4E",
+        "#101214",
+        "#05080B",
+        "#020305"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_iridescent_glass_waves",
+      "title": "Iridescent Glass Waves",
+      "author": "Aura Studio",
+      "category": "abstract",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "abstract",
+        "3D"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_iridescent_glass_waves.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_iridescent_glass_waves.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#8A8791",
+        "#403F4D",
+        "#08080A",
+        "#000000"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_prism_crystal_shards",
+      "title": "Prism Crystal Shards",
+      "author": "Aura Studio",
+      "category": "abstract",
+      "tags": [
+        "4K",
+        "AMOLED",
+        "abstract",
+        "3D"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_prism_crystal_shards.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_prism_crystal_shards.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#474741",
+        "#141210",
+        "#010101",
+        "#000000"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_autumn_volcanic_canyon",
+      "title": "Autumn Volcanic Canyon",
+      "author": "Aura Studio",
+      "category": "nature",
+      "tags": [
+        "4K",
+        "nature",
+        "landscape",
+        "AMOLED"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_autumn_volcanic_canyon.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_autumn_volcanic_canyon.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#6B6A5F",
+        "#4D4134",
+        "#372F24",
+        "#1D2020"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_bioluminescent_ocean_cove",
+      "title": "Bioluminescent Ocean Cove",
+      "author": "Aura Studio",
+      "category": "nature",
+      "tags": [
+        "4K",
+        "nature",
+        "landscape",
+        "AMOLED"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_bioluminescent_ocean_cove.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_bioluminescent_ocean_cove.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#425D6F",
+        "#283642",
+        "#161F24",
+        "#0B0E0F"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
+    {
+      "id": "2026_w51_misty_emerald_fjords",
+      "title": "Misty Emerald Fjords",
+      "author": "Aura Studio",
+      "category": "nature",
+      "tags": [
+        "4K",
+        "nature",
+        "landscape",
+        "AMOLED"
+      ],
+      "imageUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/full/2026_w51_misty_emerald_fjords.jpg",
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/founder21/aura-wallpapers-catalog@main/wallpapers/thumbs/2026_w51_misty_emerald_fjords.webp",
+      "width": 756,
+      "height": 1344,
+      "colors": [
+        "#C7AEA3",
+        "#6A6868",
+        "#363E3B",
+        "#1B241C"
+      ],
+      "isFeatured": true,
+      "weekId": "2026-W51"
+    },
     {
       "id": "2026_w51_neon_tokyo_night",
       "title": "Neon Tokyo Night",
